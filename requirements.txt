@@ -1,0 +1,6 @@
+fpdf2
+qrcode[pil]
+pandas
+streamlit
+click
+typer
